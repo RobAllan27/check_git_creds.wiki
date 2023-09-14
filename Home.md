@@ -114,34 +114,34 @@ or use the shorter 6 character field.
 
 # Git aliases
 We have a global git confige.g 
-`[user]`
-	`email = rob.m.allan@gmail.com`
-	`name = RobAllan27`
-`[core]`
-	`editor = \"C:/Program Files (x86)/GitExtensions/GitExtensions.exe\" fileeditor`
-`[pull]`
-	`rebase = false`
-`[fetch]`
-	`prune = false`
-`[rebase]`
-	`autoStash = false`
-`[diff]`
-	`guitool = bc`
-`[difftool "bc"]`
-	`path = C:/Program Files/Beyond Compare 4/bcomp.exe`
-	`cmd = \"C:/Program Files/Beyond Compare 4/bcomp.exe\" \"$LOCAL\" \"$REMOTE\"`
-`[merge]`
-	`guitool = bc`
-`[mergetool "bc"]`
-	`path = C:/Program Files/Beyond Compare 4/bcomp.exe`
-	`cmd = \"C:/Program Files/Beyond Compare 4/bcomp.exe\" \"$LOCAL\" \"$REMOTE\" \"$BASE\" \"$MERGED\"`
-`[difftool "sourcetree"]`
-	`cmd = 'C:/Program Files/Beyond Compare 4/BComp.exe' \"$LOCAL\" \"$REMOTE\"`
-`[mergetool "sourcetree"]`
-	`cmd = 'C:/Program Files/Beyond Compare 4/BComp.exe' \"$LOCAL\" \"$REMOTE\" \"$BASE\" -o \"$MERGED\"`
-	`trustExitCode = true`
-`[push]`
-	`default = current`
+* `[user]`
+* 	`email = rob.m.allan@gmail.com`
+* 	`name = RobAllan27`
+* `[core]`
+* 	`editor = \"C:/Program Files (x86)/GitExtensions/GitExtensions.exe\" fileeditor`
+* `[pull]`
+* 	`rebase = false`
+* `[fetch]`
+* 	`prune = false`
+* `[rebase]`
+* 	`autoStash = false`
+* `[diff]`
+* 	`guitool = bc`
+* `[difftool "bc"]`
+* 	`path = C:/Program Files/Beyond Compare 4/bcomp.exe`
+* 	`cmd = \"C:/Program Files/Beyond Compare 4/bcomp.exe\" \"$LOCAL\" \"$REMOTE\"`
+* `[merge]`
+* 	`guitool = bc`
+* `[mergetool "bc"]`
+* 	`path = C:/Program Files/Beyond Compare 4/bcomp.exe`
+* 	`cmd = \"C:/Program Files/Beyond Compare 4/bcomp.exe\" \"$LOCAL\" \"$REMOTE\" \"$BASE\" \"$MERGED\"`
+* `[difftool "sourcetree"]`
+* 	`cmd = 'C:/Program Files/Beyond Compare 4/BComp.exe' \"$LOCAL\" \"$REMOTE\"`
+* `[mergetool "sourcetree"]`
+* 	`cmd = 'C:/Program Files/Beyond Compare 4/BComp.exe' \"$LOCAL\" \"$REMOTE\" \"$BASE\" -o \"$MERGED\"`
+* 	`trustExitCode = true`
+* `[push]`
+* 	`default = current`
 
 We have project config file additionally - this might hold some of the config e,g for git flow .
 
