@@ -50,9 +50,14 @@ Why do this -
 * Makes development easier.
 
 # How to simplify this - git flow
-git-flow.
-git flow version
-git flow init – pick the names of features
+* `git-flow.`
+* `git flow version`
+* `git flow init – pick the names of features`
+
+Here is a typical flow - the various branches. One can name them as appropriate - but within a team it would be good to follow a practice.
+
+![image](https://github.com/RobAllan27/check_git_creds/assets/16955798/54aa778e-b9c5-47e1-a08b-a21c711cbec2)
+
 
 ## Feature
 git flow feature start implment-registration
