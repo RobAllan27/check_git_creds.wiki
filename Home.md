@@ -1,14 +1,14 @@
 This is my simple git that I had used to give a demo to others on use of Key git commands - typical things to demo are.
 
 # Basic Git commands
-`git config` 
-`git init` 
-`git add .`
-`git clone` 
-`git diff` 
-`git show <commitNumber> -  to show changes in a commit` 
-`git remote add origin https://github.com/RobAllan27/check_git_creds.git` 
-`git push -u origin master`
+* `git config` 
+* `git init` 
+* `git add .`
+* `git clone` 
+* `git diff` 
+* `git show <commitNumber> -  to show changes in a commit` 
+* `git remote add origin https://github.com/RobAllan27/check_git_creds.git` 
+* `git push -u origin master`
 
 
 # Branching
