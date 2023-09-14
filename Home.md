@@ -1,20 +1,20 @@
 This is my simple git that I had used to give a demo to others on use of Key git commands - typical things to demo are.
 
 # Basic Git commands
-`git config`
-`git init`
+`git config` 
+`git init` 
 `git add .`
-`git clone`
-`git diff`
-`git show <commitNumber> -  to show changes in a commit`
-`git remote add origin https://github.com/RobAllan27/check_git_creds.git`
+`git clone` 
+`git diff` 
+`git show <commitNumber> -  to show changes in a commit` 
+`git remote add origin https://github.com/RobAllan27/check_git_creds.git` 
 `git push -u origin master`
 
 
 # Branching
-`git branch`
-`git checkout <<branch>>`
-`git merge <<branch>> // say you are in master`
+`git branch` 
+`git checkout <<branch>>` 
+`git merge <<branch>> // say you are in master` 
 `git branch -d <<branch>>`
 
 When you have local branch that does not exist remotely – say cant_pull
@@ -24,8 +24,8 @@ When you have local branch that does not exist remotely – say cant_pull
 `or git push -u`
 
 # Examples
-`git checkout -b develop`
-`git push`
+`git checkout -b develop` 
+`git push` 
 `git checkout -b feature/implement`
 
 then make changes on the feature branch. 
